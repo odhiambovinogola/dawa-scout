@@ -1,5 +1,7 @@
 # Dawa Scout
 
+**Live:** [dawa-scout.vercel.app](https://dawa-scout.vercel.app/)
+
 AI-powered triage dashboard for Community Health Workers (CHWs) in rural Kenya. Dawa Scout
 checks patient symptoms against Kenya IDSR 2023 / IMCI thresholds in real time, flags cases
 that need escalation, and gives supervisors a single queue to review referrals — designed to
