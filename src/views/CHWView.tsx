@@ -266,7 +266,6 @@ export function CHWView() {
                         ? 'bg-[#0052CC] border-[#0052CC]'
                         : 'border-[#DFE1E6] dark:border-[#2C3E5D]'
                     }`}
-                    onClick={() => toggleSignal(signal)}
                   >
                     {form.riskSignals.includes(signal) && (
                       <svg width="12" height="9" viewBox="0 0 12 9" fill="none">
